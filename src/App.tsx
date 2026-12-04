@@ -502,12 +502,11 @@ function App() {
                 without raising property tax rates.
               </li>
               <li>
-                <strong>Fund transit with dedicated tools:</strong> Move Beltline
-                Rail funding onto <strong>More MARTA</strong>,{' '}
-                <strong>TSPLOST</strong>, and a narrowly tailored{' '}
-                <strong>Transit TAD</strong>. That way the rail gets built
-                without taking property tax revenue owed to Atlanta&apos;s
-                schoolchildren.
+                <strong>Grow Pre-K as more TADs expire:</strong> Beltline and
+                Eastside return in 2030. Later expirations through 2050 add more
+                recurring revenue. Stack those dollars into a permanent Universal
+                Pre-K program so early childhood capacity expands over time
+                instead of staying a one-time bump.
               </li>
             </ol>
           </section>
