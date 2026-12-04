@@ -279,12 +279,39 @@ strong {
 .brief__meta {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.5rem 1.25rem;
   font-size: 0.85rem;
   color: #6b6363;
   margin-bottom: 1.75rem;
   padding-bottom: 1rem;
   border-bottom: 3px solid var(--dsa-red);
+}
+
+.brief__download {
+  margin-left: auto;
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--dsa-red);
+}
+
+.brief__download:hover {
+  color: var(--dsa-red-deeper);
+}
+
+@media (max-width: 560px) {
+  .brief__download {
+    margin-left: 0;
+  }
+}
+
+@media print {
+  .brief section {
+    break-before: page;
+    page-break-before: always;
+  }
 }
 
 .toc {

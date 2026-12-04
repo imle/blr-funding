@@ -152,6 +152,13 @@ function App() {
             <span>Atlanta DSA Policy Brief</span>
             <span>Beltline Rail + Early Childhood Education</span>
             <span>No new tax rates</span>
+            <a
+              className="brief__download"
+              href={asset('building-atlantas-future.pdf')}
+              download="building-atlantas-future.pdf"
+            >
+              Download PDF
+            </a>
           </div>
 
           <nav className="toc" aria-label="Brief contents">
