@@ -132,16 +132,6 @@ function App() {
 
       <header className="hero">
         <div className="hero__inner">
-          <div className="hero__image">
-            <img
-              src={asset('hero-beltline.png')}
-              alt="Atlanta Beltline corridor ready for light rail"
-              width={800}
-              height={800}
-              decoding="async"
-              fetchPriority="high"
-            />
-          </div>
           <div className="hero__copy">
             <h1>Building Atlanta&apos;s Future</h1>
             <p className="hero__lede">
