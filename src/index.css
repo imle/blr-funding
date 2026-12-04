@@ -107,7 +107,7 @@ strong {
 }
 
 .site-nav__inner {
-  width: min(100% - 2rem, 70rem);
+  width: min(100% - 2rem, var(--container));
   margin-inline: auto;
   display: flex;
   align-items: center;
@@ -117,11 +117,12 @@ strong {
 }
 
 .site-nav__brand {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   gap: 0.5rem;
   color: #fff;
   text-decoration: none;
+  min-height: var(--nav-h);
 }
 
 .site-nav__brand:hover {
@@ -131,7 +132,8 @@ strong {
 
 .site-nav__logo {
   width: 2.2rem;
-  height: auto;
+  height: 2.2rem;
+  display: block;
 }
 
 .site-nav__name {
@@ -148,11 +150,17 @@ strong {
 
 .site-nav__links {
   display: flex;
-  align-items: center;
-  gap: 0.15rem;
+  align-items: stretch;
   list-style: none;
   margin: 0;
   padding: 0;
+  min-height: var(--nav-h);
+}
+
+.site-nav__links li {
+  display: flex;
+  align-items: stretch;
+  margin: 0;
 }
 
 .site-nav__links a {
@@ -162,8 +170,10 @@ strong {
   letter-spacing: 0.04em;
   font-size: 0.95rem;
   color: #fff;
-  padding: 0.55rem 0.75rem;
-  display: block;
+  padding: 0 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
 }
 
 .site-nav__links a:hover {
