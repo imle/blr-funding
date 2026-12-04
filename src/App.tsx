@@ -19,12 +19,12 @@ const localFunding = [
       'Allocate 50% of each 5-year package to 1–3 high-value projects under active construction.',
   },
   {
-    source: 'New Transit TAD',
+    source: 'New Transit TAD (optional)',
     duration: '2028–2057',
     pool: '$1.00B',
     share: '14%',
     commitment:
-      'Replace Beltline TAD with a focused Transit TAD; dedicate 50% of proceeds to transit expansion.',
+      'Optionally creating a focused Transit TAD could dedicate 50% of proceeds to transit expansion. Not required if More MARTA and TSPLOST commitments hold.',
   },
   {
     source: 'Total Local Pool',
@@ -259,10 +259,11 @@ function App() {
                 project.
               </li>
               <li>
-                <strong>Create a targeted Transit District:</strong> When the
-                current Beltline development zone expires, replace it with a
-                Transit District that does not use APS funding and captures new
-                development along the rail line to help pay for construction.
+                <strong>Optionally create a targeted Transit TAD:</strong>{' '}
+                When the current Beltline TAD expires, a new Transit District
+                that does not use APS funding could capture growth along the
+                rail line. This would allow More MARTA money to fund other
+                projects in addition to the rail.
               </li>
             </ul>
 
@@ -311,8 +312,10 @@ function App() {
             <p>
               Major fixed-guideway transit projects typically use a{' '}
               <strong>50% local / 50% federal</strong> funding split. Atlanta
-              already has the local revenue to cover its half through three core
-              streams:
+              already has the local revenue to cover its half through two primary
+              streams, More MARTA and reformed TSPLOST. A new Transit TAD is an
+              optional third source that can add capacity, but it is not required
+              to make the local match:
             </p>
 
             <div className="table-wrap">
@@ -369,13 +372,13 @@ function App() {
                 </span>
               </li>
               <li>
-                <strong>Transit TAD · $1.00B</strong>
+                <strong>Transit TAD · $1.00B (optional)</strong>
                 <span>
-                  Replace the expiring Beltline TAD with a targeted Transit TAD
-                  through 2057, and dedicate <strong>50%</strong> of proceeds to
-                  transit expansion. Include undeveloped parcels next to the
-                  Beltline and Neighborhood Reinvestment Initiative communities
-                  to maximize capture, without diverting APS millage.
+                  A targeted Transit TAD through 2057 could dedicate{' '}
+                  <strong>50%</strong> of proceeds to transit expansion without
+                  diverting APS millage. That would strengthen the local pool,
+                  but Beltline Rail does not depend on creating one if More MARTA
+                  and TSPLOST commitments are locked in.
                 </span>
               </li>
             </ul>
