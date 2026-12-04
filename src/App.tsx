@@ -516,26 +516,20 @@ function App() {
 
       <aside className="cta-band">
         <div className="cta-band__inner">
-          <p>
-            Atlanta can fund the rail voters already paid for and put TAD
-            revenue into classrooms. That means protecting transit dollars and
-            letting expiring districts return to the tax rolls on schedule.
-          </p>
+          <div className="cta-band__copy">
+            <h2>Take Action</h2>
+            <p>
+              Atlanta can fund the rail voters already paid for and put TAD
+              revenue into classrooms. Protect transit dollars, let expiring
+              districts return to the tax rolls on schedule, and tell city
+              leaders to deliver both.
+            </p>
+          </div>
           <div className="cta-band__actions">
-            <a
-              className="btn btn-light"
-              href="https://go.atldsa.org/blr-petition"
-              target="_blank"
-              rel="noreferrer"
-            >
+            <a className="btn btn-light" href="#sign-petition">
               Sign the Petition
             </a>
-            <a
-              className="btn btn-outline-light"
-              href="https://go.atldsa.org/fund-the-rail"
-              target="_blank"
-              rel="noreferrer"
-            >
+            <a className="btn btn-outline-light" href="#write-officials">
               Write Officials
             </a>
           </div>
