@@ -15,21 +15,27 @@ const sources = [
   },
   {
     id: 3,
+    label:
+      'City of Atlanta Auditor, Moving Atlanta Forward 2026 Annual Review',
+    href: 'https://www.atlaudit.org/uploads/3/9/5/8/39584481/26.06_moving_atlanta_forward_2026_annual_review_-_final_8.6.26.pdf',
+  },
+  {
+    id: 4,
     label: 'Atlanta Public Schools, unfunded strategic initiatives discussion',
     href: 'https://www.youtube.com/watch?v=VpQDBgVBQto',
   },
   {
-    id: 4,
+    id: 5,
     label: 'Atlanta Public Schools Strategic Plan',
     href: 'https://www.atlantapublicschools.us/about/strategic-plan',
   },
   {
-    id: 5,
+    id: 6,
     label: 'Atlanta Public Schools, Tax Allocation Districts',
     href: 'https://www.atlantapublicschools.us/boe/tax-allocation-districts',
   },
   {
-    id: 6,
+    id: 7,
     label: 'Invest Atlanta, BeltLine TAD financial statements (June 30, 2025)',
     href: 'https://www.investatlanta.com/assets/bl_tad_fs_2025-06-30_final-audited_ZW1WKyP.pdf',
   },
@@ -238,20 +244,20 @@ function App() {
               <li>
                 <strong>More MARTA</strong>
                 <span>
-                  With $900M collected to date, <strong>$3.24B</strong> is
-                  expected to be collected over the final 30 years of the 40-year
-                  program (2027–2057). Dedicating <strong>40%</strong> of
-                  remaining collections provides <strong>$1.30B</strong> toward
-                  Beltline Rail (~55.3% of the $2.35B local pool), while raising
-                  that commitment to <strong>60%</strong> provides{' '}
-                  <strong>$1.94B</strong> (~82.5% of the local pool). Across the
-                  remaining 30 years, 55% of accruing funds (
-                  <strong>$1.78B</strong>) is slated for capital projects and 45%
-                  (<strong>$1.46B</strong>) for Operations &amp; Maintenance
-                  (O&amp;M). Atlanta must defend capital dollars from overhead
-                  bloat and non-transit scope creep (such as non-rail Five Points
-                  diversions and excessive program management fees), and issue
-                  construction bonds against idle O&amp;M cash balances.
+                  <strong>$3.24B</strong> is expected to be collected over the
+                  final 30 years of the 40-year program (2027–2057). Dedicating{' '}
+                  <strong>40%</strong> of remaining collections provides{' '}
+                  <strong>$1.30B</strong> toward Beltline Rail (~55.3% of the
+                  $2.35B local need), while raising that commitment to{' '}
+                  <strong>60%</strong> provides <strong>$1.94B</strong> (~82.5%
+                  of the local need). Across the remaining 30 years, 55% of
+                  accruing funds (<strong>$1.78B</strong>) is slated for capital
+                  projects and 45% (<strong>$1.46B</strong>) for Operations
+                  &amp; Maintenance (O&amp;M). Atlanta must defend capital
+                  dollars from overhead bloat and non-transit scope creep (such
+                  as non-rail Five Points diversions and excessive program
+                  management fees), and issue construction bonds against idle
+                  O&amp;M cash balances.
                 </span>
               </li>
               <li>
@@ -259,8 +265,9 @@ function App() {
                 <span>
                   Traditional 5-year voter-approved packages spread money too
                   thin, currently generating $375 million per 5-year cycle. As of
-                  July 2026, 70% of Moving Atlanta Forward funds were still
-                  unspent. Starting with the 2027/2028 package, put{' '}
+                  July 2026, roughly 70% of Moving Atlanta Forward funds were
+                  still unspent
+                  <Footnote n={3} />. Starting with the 2027/2028 package, put{' '}
                   <strong>50% of each package</strong> into 1–3 high-value
                   projects that begin construction before the next vote. That
                   provides roughly $125M per cycle each for Southside Rail,
@@ -354,15 +361,15 @@ function App() {
               creates a large, permanent funding boost for APS to establish
               Universal Pre-K for 3- and 4-year-olds. APS has stated that it has{' '}
               <strong>$61.5M</strong> worth of unfunded strategic initiatives
-              <Footnote n={3} />, which includes universal pre-k by 2030
-              <Footnote n={4} />.
+              <Footnote n={4} />, which includes universal pre-k by 2030
+              <Footnote n={5} />.
             </p>
 
             <h3>Current TAD Revenue &amp; Post-Expiration Windfall</h3>
             <p>
               Since the inception of the TADs, APS has contributed{' '}
               <strong>$960M</strong> through 2026
-              <Footnote n={5} />. Across Atlanta&apos;s eight active TADs, more
+              <Footnote n={6} />. Across Atlanta&apos;s eight active TADs, more
               than <strong>$211M</strong> per year is diverted to Atlanta&apos;s
               redevelopment authority, meaning{' '}
               <strong>more than $100M per year is being diverted from APS</strong>
@@ -375,7 +382,7 @@ function App() {
                 <strong>Sunset the Beltline TAD in 2030:</strong> The Beltline
                 TAD has done its job, generating{' '}
                 <strong>$107.5 million</strong> in annual revenue in 2025 alone
-                <Footnote n={6} />. Letting it expire in 2030 returns that
+                <Footnote n={7} />. Letting it expire in 2030 returns that
                 expanded tax base to APS.
               </li>
               <li>

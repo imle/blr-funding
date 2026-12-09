@@ -59,16 +59,18 @@ Major fixed-guideway transit projects typically use a **50% local / 50% federal*
 half (**\$2.35B**) through three dedicated local streams: More MARTA, reformed TSPLOST packages, and a new Transit TAD:
 
 - **More MARTA:**
-    - With \$900M collected to date, **\$3.24B** is expected to be collected over the final 30 years of the 40-year
+    - **\$3.24B** is expected to be collected over the final 30 years of the 40-year
       program (2027–2057). Dedicating **40%** of remaining collections provides **\$1.30B** toward Beltline Rail
-      (\~55.3% of the \$2.35B local pool), while raising that commitment to **60%** provides **\$1.94B** (\~82.5% of the
-      local pool).
+      (\~55.3% of the \$2.35B local need), while raising that commitment to **60%** provides **\$1.94B** (\~82.5% of the
+      local need).
     - Across the remaining 30 years, 55% of accruing funds (**\$1.78B**) is slated for capital projects and 45%
       (**\$1.46B**) for Operations & Maintenance (O\&M). Atlanta must defend capital dollars from overhead bloat and
       non-transit scope creep (such as non-rail Five Points diversions and excessive program management fees), and issue
       construction bonds against idle O\&M cash balances.
 - **TSPLOST:** Traditional 5-year voter-approved packages spread money too thin, currently generating \$375 million per
-  5-year cycle. As of July 2026, 70% of Moving Atlanta Forward funds were still unspent. Starting with the 2027/2028
+  5-year cycle. As of July 2026, roughly 70% of Moving Atlanta Forward funds were still
+  unspent \[[source](https://www.atlaudit.org/uploads/3/9/5/8/39584481/26.06_moving_atlanta_forward_2026_annual_review_-_final_8.6.26.pdf)\].
+  Starting with the 2027/2028
   package, put **50% of each package** into 1-3 high-value projects that begin construction before the next vote. That
   provides roughly \$125M per cycle each for Southside Rail, Murphy Crossing infill stations, and Hulsey Yard TOD. The
   other 50% stays available for neighborhood pedestrian and micromobility improvements, safety upgrades, parks, rec
