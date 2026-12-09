@@ -100,61 +100,7 @@ try {
         width: 100% !important;
         max-width: none !important;
       }
-
-      .table-wrap {
-        overflow: visible !important;
-        width: 100% !important;
-        max-width: 100% !important;
-      }
-
-      table {
-        width: 100% !important;
-        max-width: 100% !important;
-        table-layout: auto !important;
-        font-size: 8.5pt !important;
-      }
-
-      th,
-      td {
-        padding: 0.35rem 0.4rem !important;
-        vertical-align: top !important;
-      }
-
-      th {
-        white-space: nowrap !important;
-        overflow-wrap: normal !important;
-        word-break: keep-all !important;
-      }
-
-      td {
-        white-space: normal !important;
-        overflow-wrap: break-word !important;
-        word-break: break-word !important;
-      }
-
-      td.num {
-        white-space: nowrap !important;
-        text-align: right !important;
-      }
-
-      #beltline-rail table td:first-child {
-        white-space: nowrap !important;
-        overflow-wrap: normal !important;
-        word-break: keep-all !important;
-      }
     `,
-  })
-
-  await page.evaluate(() => {
-    const table = document.querySelector('#beltline-rail table')
-    if (!table) return
-
-    table.querySelectorAll('tbody tr td:first-child').forEach((td) => {
-      const target = td.querySelector('strong') ?? td
-      const text = target.textContent ?? ''
-      if (!text.includes(' (')) return
-      target.innerHTML = text.replace(' (', '<br>(')
-    })
   })
 
   await new Promise((resolve) => setTimeout(resolve, 250))

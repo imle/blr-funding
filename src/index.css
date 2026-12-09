@@ -307,6 +307,42 @@ strong {
   }
 }
 
+.footnote {
+  font-family: var(--font-body);
+  font-size: 0.7em;
+  font-weight: 700;
+  line-height: 0;
+}
+
+.footnote a {
+  color: var(--dsa-red);
+  text-decoration: none;
+  margin-left: 0.1em;
+}
+
+.footnote a:hover {
+  color: var(--dsa-red-deeper);
+}
+
+.sources {
+  margin-top: 2.75rem;
+}
+
+.sources__list {
+  margin: 0;
+  padding-left: 1.35rem;
+  font-size: 0.9rem;
+}
+
+.sources__list li {
+  margin-bottom: 0.55rem;
+  padding-left: 0.25rem;
+}
+
+.sources__list a {
+  overflow-wrap: anywhere;
+}
+
 @media print {
   .brief section {
     break-before: page;

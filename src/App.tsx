@@ -1,106 +1,49 @@
 const asset = (path: string) =>
   `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`
 
-const localFunding = [
+const sources = [
   {
-    source: 'More MARTA (0.5% Sales Tax)',
-    duration: '2016–2057',
-    pool: '$4.14B',
-    share: '56%',
-    commitment:
-      'Dedicate 40%–60% of funds to Beltline Rail; halt non-rail diversions and overhead bloat.',
+    id: 1,
+    label: 'Atlanta BeltLine, “A Recap on the BeltLine Transit Study”',
+    href: 'https://beltline.org/blog/a-recap-on-the-beltline-transit-study/',
   },
   {
-    source: '5-Year TSPLOST Packages (0.4% Sales Tax)',
-    duration: '2028–2057',
-    pool: '$2.25B',
-    share: '30%',
-    commitment:
-      'Allocate 50% of each 5-year package to 1–3 high-value projects under active construction.',
+    id: 2,
+    label:
+      'Urbanize Atlanta, “Underground development pause; MARTA infill stations; $4M penthouse”',
+    href: 'https://atlanta.urbanize.city/post/underground-development-pause-marta-infill-stations-4m-penthouse',
   },
   {
-    source: 'New Transit TAD (optional)',
-    duration: '2028–2057',
-    pool: '$1.00B',
-    share: '14%',
-    commitment:
-      'Optionally creating a focused Transit TAD could dedicate 50% of proceeds to transit expansion. Not required if More MARTA and TSPLOST commitments hold.',
+    id: 3,
+    label: 'Atlanta Public Schools, unfunded strategic initiatives discussion',
+    href: 'https://www.youtube.com/watch?v=VpQDBgVBQto',
   },
   {
-    source: 'Total Local Pool',
-    duration: '2016–2057',
-    pool: '$7.39B',
-    share: '100%',
-    commitment:
-      'Establishes local match required to unlock 1:1 federal transit grants.',
+    id: 4,
+    label: 'Atlanta Public Schools Strategic Plan',
+    href: 'https://www.atlantapublicschools.us/about/strategic-plan',
+  },
+  {
+    id: 5,
+    label: 'Atlanta Public Schools, Tax Allocation Districts',
+    href: 'https://www.atlantapublicschools.us/boe/tax-allocation-districts',
+  },
+  {
+    id: 6,
+    label: 'Invest Atlanta, BeltLine TAD financial statements (June 30, 2025)',
+    href: 'https://www.investatlanta.com/assets/bl_tad_fs_2025-06-30_final-audited_ZW1WKyP.pdf',
   },
 ]
 
-const tadRows = [
-  {
-    district: 'Beltline',
-    remaining: '$337.2M',
-    annual: '$84.3M',
-    end: '2030 (4 yrs)',
-    cityFlow: '$30,089,896 / yr',
-  },
-  {
-    district: 'Eastside',
-    remaining: '$117.6M',
-    annual: '$29.4M',
-    end: '2030 (4 yrs)',
-    cityFlow: '$4,511,227 / yr',
-  },
-  {
-    district: 'Westside',
-    remaining: '$368.4M',
-    annual: '$30.7M',
-    end: '2038 (12 yrs)',
-    cityFlow: '$2,953,929 / yr',
-  },
-  {
-    district: 'Perry Bolton',
-    remaining: '$195.0M',
-    annual: '$13.0M',
-    end: '2041 (15 yrs)',
-    cityFlow: '$2,790,993 / yr',
-  },
-  {
-    district: 'Campbellton',
-    remaining: '$40.8M',
-    annual: '$1.7M',
-    end: '2050 (24 yrs)',
-    cityFlow: '$2,143,131 / yr',
-  },
-  {
-    district: 'Hollowell/MLK',
-    remaining: '$16.8M',
-    annual: '$0.7M',
-    end: '2050 (24 yrs)',
-    cityFlow: '$1,884,424 / yr',
-  },
-  {
-    district: 'Metropolitan',
-    remaining: '$12.0M',
-    annual: '$0.5M',
-    end: '2050 (24 yrs)',
-    cityFlow: '$943,500 / yr',
-  },
-  {
-    district: 'Stadium',
-    remaining: '$33.6M',
-    annual: '$1.4M',
-    end: '2050 (24 yrs)',
-    cityFlow: '$867,122 / yr',
-  },
-  {
-    district: 'Total',
-    remaining: '$1.121B',
-    annual: '$161.7M',
-    end: '2030–2050',
-    cityFlow: '$46,184,221 / yr',
-  },
-]
+function Footnote({ n }: { n: number }) {
+  return (
+    <sup className="footnote">
+      <a href={`#fn-${n}`} aria-label={`Source ${n}`}>
+        {n}
+      </a>
+    </sup>
+  )
+}
 
 function App() {
   return (
@@ -139,8 +82,8 @@ function App() {
               Atlanta&apos;s children, without raising tax rates.
             </p>
             <p className="hero__sub">
-              A policy brief on funding both with existing transit taxes and
-              Tax Allocation Districts that expire on schedule.
+              A policy brief on funding both with existing transit taxes and Tax
+              Allocation Districts that expire on schedule.
             </p>
           </div>
         </div>
@@ -166,7 +109,7 @@ function App() {
             <ol>
               <li>
                 <a href="#executive-summary">
-                  Executive Summary: How We Pay for Both
+                  How We Pay for Both Without Raising Taxes
                 </a>
               </li>
               <li>
@@ -184,50 +127,49 @@ function App() {
 
           <p>
             Atlanta does not have to choose between expanding public transit and
-            early childhood education. By spending existing local taxes more
-            carefully, protecting dedicated transit dollars, and letting Tax
-            Allocation Districts (TADs) return to the public tax rolls on
-            schedule, Atlanta can fund the full 22-mile Beltline Light Rail loop
-            and free up tens of millions of dollars a year for Atlanta Public
-            Schools (APS) to deliver Universal Pre-K.
+            early childhood education. By changing how we spend existing local
+            taxes, taking better advantage of dedicated transit dollars, and
+            letting existing Tax Allocation Districts (TADs) expire on schedule,
+            Atlanta can fund the full 22-mile Beltline Light Rail loop and at the
+            same time free up tens of millions of dollars a year for Atlanta
+            Public Schools (APS) to deliver Universal Pre-K.
           </p>
 
           <div className="pull-stat">
             <div className="pull-stat__item">
-              <div className="pull-stat__value">$7.39B</div>
+              <div className="pull-stat__value">$3.5B</div>
               <div className="pull-stat__label">
-                Local capital pool to unlock 1:1 federal transit match
+                To build Beltline Rail
+                <Footnote n={1} />
               </div>
             </div>
             <div className="pull-stat__item">
-              <div className="pull-stat__value">$30M+</div>
+              <div className="pull-stat__value">$1.3B</div>
               <div className="pull-stat__label">
-                Annual City revenue when Beltline TAD expires in 2030
-              </div>
-            </div>
-            <div className="pull-stat__item">
-              <div className="pull-stat__value">$46M+</div>
-              <div className="pull-stat__label">
-                Annual City floor as all eight TADs return to tax rolls
+                To build the 4 infill stations
+                <Footnote n={2} />
               </div>
             </div>
           </div>
 
           <section id="executive-summary" aria-labelledby="exec-heading">
             <h2 id="exec-heading" className="section-banner">
-              Executive Summary: How We Pay for Both Without Raising Taxes
+              How We Pay for Both Without Raising Taxes
             </h2>
 
             <p>
-              Atlanta can build the full 22-mile Beltline Light Rail loop{' '}
+              Atlanta can build the{' '}
               <strong>
-                and fund free Universal Pre-K for every child in Atlanta Public
-                Schools
-              </strong>
-              , without raising tax rates. This plan does not create new taxes.
-              It fixes how we spend money we already collect, and it lets
-              temporary development zones expire on time so school money returns
-              to schools.
+                full 22-mile Beltline Light Rail loop and fund free Universal
+                Pre-K for every child in Atlanta Public Schools
+              </strong>{' '}
+              right now, without raising tax rates. This plan does not rely on
+              new taxes; instead, it fixes how we spend money we already collect
+              and prevents legacy TADs from continuing to pull money from our
+              school system. Even under the current Administration, the Federal
+              Government has been funding transit projects roughly inline with
+              the traditional 50/50 split where, once 50% of funding is secured
+              locally, the Federal Government matches the other half.
             </p>
 
             <h3>1. Building Beltline Rail</h3>
@@ -235,65 +177,38 @@ function App() {
               Billions of dollars in local sales taxes meant for transit are
               sitting unspent or getting pulled into non-rail projects. If we
               manage those funds better, Atlanta can put up its half of the cost
-              and unlock matching federal dollars for the full rail loop:
+              and unlock matching federal dollars for the full rail loop. It
+              starts with dedicating More MARTA funding to the project and using
+              40%–60% of the remaining collections toward Beltline Rail and a new
+              TAD on the Beltline dedicated entirely to transit that forgoes the
+              APS-specific increment. As for the remainder of the local funding
+              gap, existing Transportation Special Purpose Local Option Sales Tax
+              (TSPLOST) funds are left mostly unspent because the project lists
+              are often unfocused and scattered. Their next round of projects
+              should be limited, with the majority of their funding going to rail
+              and infill-station projects. Finally, the state rideshare tax would
+              be more than capable of providing supplemental funding for the
+              build-out as well as helping fund operations as Beltline Rail comes
+              online.
             </p>
-            <ul>
-              <li>
-                <strong>Use More MARTA for what voters approved:</strong>{' '}
-                Dedicate 40% to 60% of the existing half-penny &ldquo;More
-                MARTA&rdquo; sales tax to Beltline Rail. Stop draining that fund
-                for unrelated expenses and bloated overhead.
-              </li>
-              <li>
-                <strong>Focus TSPLOST packages:</strong> About 70% of the current
-                Moving Atlanta Forward package is still unspent because the
-                project list is too scattered. Starting in 2027, put half of
-                every 5-year package into just 1 to 3 major projects, such as
-                Southside Beltline Rail, so the city can actually move Atlanta
-                forward.
-              </li>
-              <li>
-                <strong>Claim state and federal money:</strong> Steady local
-                funding unlocks a 50/50 federal match. We can also ask the state
-                to direct its ~$30 million/year rideshare transit tax toward the
-                project.
-              </li>
-              <li>
-                <strong>Optionally create a targeted Transit TAD:</strong>{' '}
-                When the current Beltline TAD expires, a new Transit District
-                that does not use APS funding could capture growth along the
-                rail line. This would allow More MARTA money to fund other
-                projects in addition to the rail.
-              </li>
-            </ul>
 
             <h3>2. Funding Free Universal Pre-K</h3>
             <p>
-              For decades, Atlanta froze property tax growth in booming
+              For decades, Atlanta froze property tax growth in underserved
               neighborhoods through Tax Allocation Districts (TADs), sending that
               growth to real estate redevelopment instead of public schools.
-              Those temporary zones have done their job. Letting them expire on
-              schedule creates a lasting funding boost for kids:
+              Atlanta&apos;s TADs, especially the Beltline TAD, were meant to
+              spur development in these areas and have done so. Letting them
+              expire on schedule will prevent further tax dollars from going
+              toward the real-estate and developer industry that continues to
+              lobby for their extensions, and at the same time help build a
+              better future for Atlanta families. First we must let the Beltline
+              TAD expire on schedule in order to allow the nearly{' '}
+              <strong>$50 million a year</strong> APS is being shorted to flow
+              back into the school system. APS has made it clear that universal
+              pre-k is the plan, and this will ensure they are able to reach that
+              goal.
             </p>
-            <ul>
-              <li>
-                <strong>Let the Beltline TAD expire on time in 2030:</strong> The
-                Beltline district currently brings in over $84 million a year.
-                When it expires as scheduled in 2030, those property taxes flow
-                back to the City and Atlanta Public Schools. That unlocks{' '}
-                <strong>$30 million+ a year</strong> for City services, tens of
-                millions more for APS, and over{' '}
-                <strong>$46 million a year</strong> in City revenue alone as
-                other districts expire.
-              </li>
-              <li>
-                <strong>Put that money into classrooms:</strong> Schools receive
-                roughly half of local property taxes. Letting the Beltline TAD
-                expire gives APS tens of millions of dollars every year, enough
-                to fund Universal Pre-K teachers and classrooms without raising
-                property taxes.
-              </li>
-            </ul>
           </section>
 
           <section id="beltline-rail" aria-labelledby="rail-heading">
@@ -304,99 +219,92 @@ function App() {
             <p>
               Full 22-mile Beltline Light Rail includes connectors like Southside
               Rail, infill stations at Murphy Crossing, and Transit-Oriented
-              Development (TOD) at Hulsey Yard. Getting there means pairing
-              disciplined local funding with standard federal matching rules.
+              Development (TOD) at Hulsey Yard. Getting there means ensuring we
+              hit the 50% mark with local funds and guaranteeing those funds will
+              be dedicated to the build-out of both light and heavy rail
+              projects.
             </p>
 
-            <h3>1. Local Foundational Funding ($7.39 Billion Pool, 2016–2057)</h3>
+            <h3>1. Local Foundational Funding</h3>
             <p>
               Major fixed-guideway transit projects typically use a{' '}
-              <strong>50% local / 50% federal</strong> funding split. Atlanta
-              already has the local revenue to cover its half through two primary
-              streams, More MARTA and reformed TSPLOST. A new Transit TAD is an
-              optional third source that can add capacity, but it is not required
-              to make the local match:
+              <strong>50% local / 50% federal</strong> funding split. Atlanta can
+              cover its half (<strong>$2.35B</strong>) through three dedicated
+              local streams: More MARTA, reformed TSPLOST packages, and a new
+              Transit TAD:
             </p>
-
-            <div className="table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th>Local Funding Source</th>
-                    <th>Duration</th>
-                    <th className="num">Est. Capital Pool</th>
-                    <th className="num">Share</th>
-                    <th>Core Policy Commitment</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {localFunding.map((row) => (
-                    <tr key={row.source}>
-                      <td>
-                        <strong>{row.source}</strong>
-                      </td>
-                      <td>{row.duration}</td>
-                      <td className="num">{row.pool}</td>
-                      <td className="num">{row.share}</td>
-                      <td>{row.commitment}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
 
             <ul className="source-list">
               <li>
-                <strong>More MARTA · $4.14B</strong>
+                <strong>More MARTA</strong>
                 <span>
-                  Protect the ~$4B program from overhead, non-transit scope
-                  creep, and unapproved expenses. Dedicating{' '}
-                  <strong>40%</strong> over the next 25 years covers{' '}
-                  <strong>34.3%</strong> of total local capital needs. Raising
-                  that to <strong>60%</strong> covers <strong>51.4%</strong>,
-                  enough to anchor funding for the entire loop.
+                  With $900M collected to date, <strong>$3.24B</strong> is
+                  expected to be collected over the final 30 years of the 40-year
+                  program (2027–2057). Dedicating <strong>40%</strong> of
+                  remaining collections provides <strong>$1.30B</strong> toward
+                  Beltline Rail (~55.3% of the $2.35B local pool), while raising
+                  that commitment to <strong>60%</strong> provides{' '}
+                  <strong>$1.94B</strong> (~82.5% of the local pool). Across the
+                  remaining 30 years, 55% of accruing funds (
+                  <strong>$1.78B</strong>) is slated for capital projects and 45%
+                  (<strong>$1.46B</strong>) for Operations &amp; Maintenance
+                  (O&amp;M). Atlanta must defend capital dollars from overhead
+                  bloat and non-transit scope creep (such as non-rail Five Points
+                  diversions and excessive program management fees), and issue
+                  construction bonds against idle O&amp;M cash balances.
                 </span>
               </li>
               <li>
-                <strong>TSPLOST · $2.25B</strong>
+                <strong>TSPLOST</strong>
                 <span>
-                  Traditional 5-year packages spread money too thin. As of July
-                  2026, 70% of Moving Atlanta Forward funds were still unspent.
-                  Starting with the 2027/2028 package, put{' '}
+                  Traditional 5-year voter-approved packages spread money too
+                  thin, currently generating $375 million per 5-year cycle. As of
+                  July 2026, 70% of Moving Atlanta Forward funds were still
+                  unspent. Starting with the 2027/2028 package, put{' '}
                   <strong>50% of each package</strong> into 1–3 high-value
-                  projects that begin construction before the next vote. That is
-                  roughly $125M per cycle each for Southside Rail, Murphy
-                  Crossing infill stations, and Hulsey Yard TOD. The other 50%
-                  stays available for neighborhood pedestrian, micromobility, and
-                  safety upgrades.
+                  projects that begin construction before the next vote. That
+                  provides roughly $125M per cycle each for Southside Rail,
+                  Murphy Crossing infill stations, and Hulsey Yard TOD. The other
+                  50% stays available for neighborhood pedestrian and
+                  micromobility improvements, safety upgrades, parks, rec
+                  centers, and fire stations.
                 </span>
               </li>
               <li>
-                <strong>Transit TAD · $1.00B (optional)</strong>
+                <strong>New Transit TAD</strong>
                 <span>
-                  A targeted Transit TAD through 2057 could dedicate{' '}
-                  <strong>50%</strong> of proceeds to transit expansion without
-                  diverting APS millage. That would strengthen the local pool,
-                  but Beltline Rail does not depend on creating one if More MARTA
-                  and TSPLOST commitments are locked in.
+                  Replace the expiring Beltline TAD with a targeted Transit TAD
+                  through 2057, dedicating 50% (<strong>$0.5B</strong>) of
+                  proceeds to transit expansion while leaving APS property taxes
+                  untouched. Incorporating undeveloped parcels adjacent to the
+                  corridor alongside Neighborhood Reinvestment Initiative (NRI)
+                  communities maximizes value capture as transit is built out.
+                </span>
+              </li>
+              <li>
+                <strong>State Transit Funding</strong>
+                <span>
+                  Georgia collects nearly <strong>$30 million a year</strong>{' '}
+                  from the state rideshare fee, which is legally restricted to
+                  transit. Directing that money to Beltline Rail would create an
+                  immediate, recurring stream for construction or operations.
                 </span>
               </li>
             </ul>
 
-            <h3>2. Federal &amp; State Leverage</h3>
+            <h3>2. Federal Funds</h3>
+            <p>
+              With all of the funding above going to either light rail or
+              infill stations, the final annual tally needed from More MARTA
+              would need to be $1.45B (~45%) to meet the halfway mark necessary
+              to hit the 1:1 federal match.
+            </p>
             <ul>
               <li>
                 <strong>Federal Capital Investment Grants (50% Match):</strong>{' '}
-                Dedicated local commitments from More MARTA and TSPLOST put
-                Atlanta in position to draw matching federal transit dollars on a
-                1:1 basis.
-              </li>
-              <li>
-                <strong>State Transit Funding (~$30 Million/Year):</strong>{' '}
-                Georgia collects nearly <strong>$30 million a year</strong> from
-                the state rideshare fee, which is legally restricted to transit.
-                Directing that money to Beltline Rail would create an immediate,
-                recurring stream for construction or operations.
+                Dedicated local commitments from More MARTA, TSPLOST, and state
+                funding put Atlanta in a position to draw matching federal
+                transit dollars on a 1:1 basis.
               </li>
             </ul>
 
@@ -412,9 +320,9 @@ function App() {
                 to station financing.
               </li>
               <li>
-                <strong>Ground-Level TOD Leasing:</strong> Lease
-                authority-owned land at stations to private developers, with 100%
-                of ground-lease revenue going to transit.
+                <strong>Ground-Level TOD Leasing:</strong> Lease authority-owned
+                land at stations to private developers, with 100% of ground-lease
+                revenue going to transit.
               </li>
               <li>
                 <strong>Beltline Parking Tax &amp; Meter Revenue:</strong> A
@@ -431,8 +339,8 @@ function App() {
             </h2>
 
             <p>
-              Transit can be funded through dedicated sales taxes and targeted
-              transit districts.{' '}
+              While transit can be funded through dedicated sales taxes and
+              targeted transit districts,{' '}
               <strong>
                 Atlanta Public Schools (APS) depend directly on property tax
                 revenues
@@ -444,65 +352,31 @@ function App() {
             <p>
               Letting those TADs expire on schedule, instead of extending them,
               creates a large, permanent funding boost for APS to establish
-              Universal Pre-K for 3- and 4-year-olds.
+              Universal Pre-K for 3- and 4-year-olds. APS has stated that it has{' '}
+              <strong>$61.5M</strong> worth of unfunded strategic initiatives
+              <Footnote n={3} />, which includes universal pre-k by 2030
+              <Footnote n={4} />.
             </p>
 
             <h3>Current TAD Revenue &amp; Post-Expiration Windfall</h3>
             <p>
-              Across Atlanta&apos;s eight active TADs, more than{' '}
-              <strong>$1.12 billion</strong> in remaining collections will come
-              in before their scheduled end dates. Once they expire,{' '}
-              <strong>$46.18 million per year</strong> returns to the City&apos;s
-              general fund. That figure is a conservative floor based on the
-              City&apos;s ~25% historical share. APS would receive an even larger
-              recurring share:
+              Since the inception of the TADs, APS has contributed{' '}
+              <strong>$960M</strong> through 2026
+              <Footnote n={5} />. Across Atlanta&apos;s eight active TADs, more
+              than <strong>$211M</strong> per year is diverted to Atlanta&apos;s
+              redevelopment authority, meaning{' '}
+              <strong>more than $100M per year is being diverted from APS</strong>
+              .
             </p>
 
-            <div className="table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th>TAD District</th>
-                    <th className="num">Remaining Funds</th>
-                    <th className="num">2023 Annual</th>
-                    <th>Scheduled End</th>
-                    <th className="num">Post-TAD City Flow (Floor)</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {tadRows.map((row) => (
-                    <tr key={row.district}>
-                      <td>
-                        <strong>{row.district}</strong>
-                      </td>
-                      <td className="num">{row.remaining}</td>
-                      <td className="num">{row.annual}</td>
-                      <td>{row.end}</td>
-                      <td className="num">{row.cityFlow}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-
-            <p className="note">
-              The table reflects the City of Atlanta&apos;s ~25% portion of
-              historical 30-year TAD averages. APS receives roughly half of local
-              property tax millage, and 2030 property values are substantially
-              higher than those long-run averages. Returning the Beltline TAD
-              alone to the tax rolls in 2030 restores tens of millions of dollars
-              a year to APS, enough to staff and operate universal early
-              childhood classrooms.
-            </p>
-
-            <h3>How This Delivers Universal Pre-K</h3>
+            <h3>Delivering Universal Pre-K</h3>
             <ol>
               <li>
                 <strong>Sunset the Beltline TAD in 2030:</strong> The Beltline
-                TAD has done its real estate job, generating{' '}
-                <strong>$84.3 million</strong> in annual revenue in 2023 alone.
-                Letting it expire in 2030 returns that expanded tax base to APS
-                and the City.
+                TAD has done its job, generating{' '}
+                <strong>$107.5 million</strong> in annual revenue in 2025 alone
+                <Footnote n={6} />. Letting it expire in 2030 returns that
+                expanded tax base to APS.
               </li>
               <li>
                 <strong>Earmark returned millage for early childhood:</strong>{' '}
@@ -518,6 +392,21 @@ function App() {
                 Pre-K program so early childhood capacity expands over time
                 instead of staying a one-time bump.
               </li>
+            </ol>
+          </section>
+
+          <section id="sources" className="sources" aria-labelledby="sources-heading">
+            <h2 id="sources-heading" className="section-banner">
+              Sources
+            </h2>
+            <ol className="sources__list">
+              {sources.map((source) => (
+                <li key={source.id} id={`fn-${source.id}`}>
+                  <a href={source.href} target="_blank" rel="noreferrer">
+                    {source.label}
+                  </a>
+                </li>
+              ))}
             </ol>
           </section>
         </div>
