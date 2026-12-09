@@ -307,6 +307,20 @@ strong {
   }
 }
 
+.scroll-anchor {
+  display: block;
+  position: relative;
+  top: calc(-1 * var(--nav-h));
+  height: 0;
+  width: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.sources__list li[id^='fn-'] {
+  scroll-margin-top: calc(var(--nav-h) + 0.75rem);
+}
+
 .footnote {
   font-family: var(--font-body);
   font-size: 0.7em;

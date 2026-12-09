@@ -188,7 +188,8 @@ function renderSources(sources) {
         `<li id="fn-${s.id}"><a href="${escapeHtml(s.href)}" target="_blank" rel="noreferrer">${escapeHtml(s.label)}</a></li>`,
     )
     .join('\n')
-  return `<section id="sources" class="sources" aria-labelledby="sources-heading">
+  return `<section class="sources" aria-labelledby="sources-heading">
+  <div class="scroll-anchor" id="sources" aria-hidden="true"></div>
   <h2 id="sources-heading" class="section-banner">Sources</h2>
   <ol class="sources__list">
     ${items}
@@ -224,7 +225,8 @@ for (const block of blocks.slice(1)) {
   contentSections.push({
     id,
     title: block.title,
-    html: `<section id="${id}" aria-labelledby="${id}-heading">
+    html: `<section aria-labelledby="${id}-heading">
+  <div class="scroll-anchor" id="${id}" aria-hidden="true"></div>
   <h2 id="${id}-heading" class="section-banner">${escapeHtml(block.title)}</h2>
   ${bodyHtml}
 </section>`,
