@@ -119,7 +119,9 @@ initiatives \[[source](https://www.youtube.com/watch?v=VpQDBgVBQto)\] which incl
 
 Since the inception of the TADs, APS has contributed **\$960M** through
 2026 \[[source](https://www.atlantapublicschools.us/boe/tax-allocation-districts)\]. Across Atlanta's eight active TADs,
-more than **\$211M** per-year is diverted to Atlanta’s redevelopment authority, meaning **more than \$100M per year is
+more than **\$211M** per-year is diverted to Atlanta’s redevelopment
+authority \[[source](https://www.investatlanta.com/about-us/statements-records)\],
+meaning **more than \$100M per year is
 being diverted from APS.**
 
 ### Delivering Universal Pre-K

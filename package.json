@@ -4,8 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build && npm run generate:pdf",
+    "dev": "npm run generate:html && vite",
+    "build": "npm run generate:html && tsc -b && vite build && npm run generate:pdf",
+    "generate:html": "node scripts/generate-html.mjs",
     "generate:pdf": "node scripts/generate-pdf.mjs",
     "lint": "oxlint",
     "preview": "vite preview"
@@ -22,6 +23,7 @@
     "@vitejs/devtools-rolldown": "^0.8.3",
     "@vitejs/devtools-vite": "^0.8.3",
     "@vitejs/plugin-react": "^6.3.0",
+    "marked": "^18.4.1",
     "oxlint": "^1.94.0",
     "playwright": "^1.65.2",
     "typescript": "~7.0.2",
