@@ -10,8 +10,8 @@ free up tens of millions of dollars a year for Atlanta Public Schools (APS) to d
 **Key figures**
 
 - **\$3.5B** to build Beltline Rail \[[source](https://beltline.org/blog/a-recap-on-the-beltline-transit-study/)\]
-- **\$1.3B** to build the 4 infill
-  stations \[[source](https://atlanta.urbanize.city/post/underground-development-pause-marta-infill-stations-4m-penthouse)\]
+- **\$1.3B** to build the 4 infill stations \[[source](https://atlanta.urbanize.city/post/underground-development-pause-marta-infill-stations-4m-penthouse)\]
+- **\$61.5M** unfunded APS strategic goals \[[source](https://www.youtube.com/watch?v=VpQDBgVBQto)\]
 
 ---
 
@@ -112,8 +112,7 @@ and the City of Atlanta to subsidize real estate redevelopment.
 
 Letting those TADs expire on schedule, instead of extending them, creates a large, permanent funding boost for APS to
 establish Universal Pre-K for 3- and 4-year-olds. APS has stated that it has \$61.5M worth of unfunded strategic
-initiatives \[[source](https://www.youtube.com/watch?v=VpQDBgVBQto)\] which includes universal pre-k by
-2030 \[[source](https://www.atlantapublicschools.us/about/strategic-plan)\].
+initiatives which includes universal pre-k by 2030 \[[source](https://www.atlantapublicschools.us/about/strategic-plan)\].
 
 ### Current TAD Revenue & Post-Expiration Windfall
 

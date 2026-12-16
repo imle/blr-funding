@@ -49,7 +49,6 @@ function App() {
           <div className="brief__meta">
             <span>Atlanta DSA Policy Brief</span>
             <span>Beltline Rail + Early Childhood Education</span>
-            <span>No new tax rates</span>
             <a
               className="brief__download"
               href={asset('building-atlantas-future.pdf')}

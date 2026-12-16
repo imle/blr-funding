@@ -96,6 +96,35 @@ try {
         page-break-before: always;
       }
 
+      /* Keep headings with the content that follows */
+      .brief h2,
+      .brief h3,
+      .brief h4,
+      .section-banner,
+      .source-list > li > strong:first-child {
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+
+      .brief h2 + *,
+      .brief h3 + *,
+      .brief h4 + *,
+      .section-banner + *,
+      .source-list > li > strong:first-child + * {
+        break-before: avoid;
+        page-break-before: avoid;
+      }
+
+      /* Keep funding-stream cards, stats, and notes intact */
+      .source-list > li,
+      .pull-stat__item,
+      .note,
+      .table-wrap,
+      tr {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
       .brief .container {
         width: 100% !important;
         max-width: none !important;
